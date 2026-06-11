@@ -1,0 +1,5 @@
+Warhammer.class
+warhammer/csv/CSVModel.class
+warhammer/csv/Reader.class
+warhammer/csv/StatsModel.class
+warhammer/gui/WarhammerGui.class
